@@ -7,7 +7,7 @@ redirect_from:
   - /about.html
 ---
 
-I am Zhuoli Xie, a recent graduate of UT Austin and a Production Engineer at Meta's Enterprise Infrastructure and Security organization.
+I am Zhuoli Xie, a recent graduate of UT Austin and a Production Engineer at Meta's Cloud Foundation.
 
 ### tl; dr
 
@@ -21,12 +21,14 @@ I followed my parents to the U.S. after 8th grade, first attending public high s
 
 I then attended the University of Texas at Austin, where I pivoted to explore more hands-on work with software engineering, finding myself with the [Texas Product Engineering Organization](https://txproduct.org), and built the skills that got me to where I am today. I also developed my interest in hackathons over college: they serve as opportunities to meet diverse, talented people, time for me to focus on building meaningful things, and excuses to travel. 
 
+I turned out to not be awfully enthused by CSS and the likes; over successive internships, I have found my interest in the backend infrastructure side of work, despite less-than-pleasant experience with the notorious OS class. After a year at Meta's Enterprise Infrastructure org working on various kinds of compute provisioning, I decided to ~~yell angrily at the cloud and~~ joined Cloud Foundation.
+
 ### Teaching
 
 One of the most valuable things I did over my education journey is teaching. I strongly believe in paying forward - to that end, I find teaching to be not only an effective way to train my communication skills and strengthen my own understanding of the subject matter, but also a way to help foster new generations of talent in topics of my passion.Check out the "Teaching" tab for more information.
 
 ### Personal
 
-I enjoy traveling - both for the scenery, and for the travel experience itself. I maintain my [FlightRadar24 profile](https://my.flightradar24.com/B_1168), and try to explore new places when feasible. I especially enjoy transit-accessible natural hikes - whether that's Pelham Bay Park or San Bruno Mountain.
+I enjoy traveling - both for the scenery, and for the travel experience itself. I maintain my [FlightRadar24 profile](https://my.flightradar24.com/B_1168), and try to explore new places when feasible. I especially appreciate transit-accessible trips - whether that's Pelham Bay Park or San Bruno Mountain.
 
 My interest in the air also shapes my gaming experiences: this spans from building spacecrafts in Kerbal Space Program, to controlling on VATSIM, to combatting enemy planes in War Thunder (no, I am NOT the one who leaked the 12345th secret to Gaijin). I wouldn't call myself a professional in any of them, but I quite enjoy the process.
