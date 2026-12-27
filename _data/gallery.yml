@@ -1,15 +1,23 @@
----
-layout: none
+# Gallery items, in display order.
+# image_path is the public URL path. A file at _gallery/photo.JPG
+# is served at /gallery/photo.JPG. A file at _gallery/images/photo.JPG
+# is served at /gallery/images/photo.JPG. Keep the letter case exact.
 gallery_items:
-  - image_path: images/beijing-great-wall.JPG
-    title: Test Image 1
-  - image_path: images/screenshots/Screenshot 2026-12-26 at 21.02.02.png
-    title: Screenshot
-  - image_path: images/screenshots/Screenshot 2026-12-26 at 21.30.05.png
-    title: Latest Screenshot
-  - image_path: images/screenshots/Screenshot 2026-12-26 at 21.40.49.png
-    title: Another Screenshot
-  - image_path: images/screenshots/Screenshot 2026-12-26 at 22.06.25.png
-    title: Latest Screenshot
-
----
+  - image_path: /gallery/images/beijing-great-wall.JPG
+    title: "Great Wall, Beijing"
+    alt: "Visitors walk down a steep section of the Great Wall above green mountains"
+  - image_path: /gallery/IMG20250808143836.JPG
+    title: "Pan Am 747, Clipper San Carlos"
+    alt: "Nose and engines of a Pan Am Boeing 747 under a clear blue sky"
+  - image_path: /gallery/guangzhou-martyr-statue.JPG
+    title: "Guangzhou martyrs memorial"
+    alt: "Stone memorial statue of a hand holding a rifle, framed by trees"
+  - image_path: /gallery/IMG20250729155134.JPG
+    title: "Garden pond"
+    alt: "Circular lily pond ringed with flowers in a green garden"
+  - image_path: /gallery/IMG20250725135602.JPG
+    title: "Pier"
+    alt: "Long concrete pier with lamp posts crossing calm water under cloud"
+  - image_path: /gallery/IMG20250607092221.JPG
+    title: "Museum tanks"
+    alt: "Two historic tanks on display inside a museum hall"

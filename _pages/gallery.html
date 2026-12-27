@@ -1,24 +1,69 @@
 ---
-layout: archive
+layout: gallery
 title: "Gallery"
 permalink: /gallery/
-author_profile: true
+author_profile: false
 ---
 
-{% include base_path %}
-
 <div class="gallery">
-  {% for gallery in site.data.gallery.gallery_items reversed %}
-    <figure>
-      <a href="{{ site.baseurl }}/gallery.html#{{ gallery.image_path | replace: ' ', '' }}">
-        <img src="{{ site.baseurl }}{{ gallery.image_path }}" alt="{% if gallery.alt %}{{ gallery.alt }}{% else %}Gallery image{% endif %}" style="max-width: 100%; height: auto; width: 400px;" />
-      </a>
-      
-      {% if gallery.title %}
-      <figcaption class="gallery-caption">
-        {{ gallery.title }}
-      </figcaption>
-      {% endif %}
-    </figure>
+  {% for item in site.data.gallery.gallery_items %}
+  <figure class="gallery-item">
+    <a class="gallery-link" href="{{ item.image_path | relative_url }}" data-title="{{ item.title | escape }}">
+      <img src="{{ item.image_path | relative_url }}" alt="{{ item.alt | default: item.title | escape }}" loading="lazy">
+    </a>
+    {% if item.title %}
+    <figcaption class="gallery-caption">{{ item.title }}</figcaption>
+    {% endif %}
+  </figure>
   {% endfor %}
 </div>
+
+<dialog class="gallery-lightbox" aria-label="Photo viewer">
+  <button class="gallery-lightbox-close" type="button" aria-label="Close">&times;</button>
+  <button class="gallery-lightbox-prev" type="button" aria-label="Previous photo">&#8249;</button>
+  <figure>
+    <img alt="">
+    <figcaption></figcaption>
+  </figure>
+  <button class="gallery-lightbox-next" type="button" aria-label="Next photo">&#8250;</button>
+</dialog>
+
+<script>
+(function () {
+  var links = Array.prototype.slice.call(document.querySelectorAll(".gallery-link"));
+  var box = document.querySelector(".gallery-lightbox");
+  if (!links.length || !box || typeof box.showModal !== "function") return;
+  var img = box.querySelector("img");
+  var caption = box.querySelector("figcaption");
+  var index = 0;
+
+  function show(i) {
+    index = (i + links.length) % links.length;
+    var link = links[index];
+    var thumb = link.querySelector("img");
+    img.src = link.href;
+    img.alt = thumb ? thumb.alt : "";
+    caption.textContent = link.getAttribute("data-title") || "";
+  }
+
+  links.forEach(function (link, i) {
+    link.addEventListener("click", function (event) {
+      event.preventDefault();
+      show(i);
+      box.showModal();
+    });
+  });
+
+  box.querySelector(".gallery-lightbox-close").addEventListener("click", function () { box.close(); });
+  box.querySelector(".gallery-lightbox-prev").addEventListener("click", function () { show(index - 1); });
+  box.querySelector(".gallery-lightbox-next").addEventListener("click", function () { show(index + 1); });
+  box.addEventListener("click", function (event) {
+    if (event.target === box) box.close();
+  });
+  document.addEventListener("keydown", function (event) {
+    if (!box.open) return;
+    if (event.key === "ArrowLeft") show(index - 1);
+    if (event.key === "ArrowRight") show(index + 1);
+  });
+})();
+</script>
