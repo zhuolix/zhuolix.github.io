@@ -12,6 +12,7 @@
 
   .gallery-item {
     position: relative;
+    display: block;
     break-inside: avoid;
     margin: 0 0 4px;
     overflow: hidden;
@@ -27,6 +28,7 @@
     display: block;
     width: 100%;
     height: auto;
+    margin: 0;
     border-radius: 0;
   }
 
@@ -36,6 +38,7 @@
     right: 0;
     bottom: 0;
     left: 0;
+    margin: 0;
     padding: 28px 12px 10px;
     background: linear-gradient(transparent, rgba(0, 0, 0, 0.72));
     color: #fff;
@@ -70,6 +73,7 @@
   }
 
   figure {
+    display: block;
     margin: 0;
     text-align: center;
   }
@@ -83,6 +87,7 @@
   }
 
   figcaption {
+    margin: 0;
     padding: 10px 16px 0;
     color: #fff;
     font-size: 14px;
