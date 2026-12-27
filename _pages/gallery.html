@@ -1,0 +1,24 @@
+---
+layout: archive
+title: "Gallery"
+permalink: /gallery/
+author_profile: true
+---
+
+{% include base_path %}
+
+<div class="gallery">
+  {% for gallery in site.data.gallery.gallery_items reversed %}
+    <figure>
+      <a href="{{ site.baseurl }}/gallery.html#{{ gallery.image_path | replace: ' ', '' }}">
+        <img src="{{ site.baseurl }}{{ gallery.image_path }}" alt="{% if gallery.alt %}{{ gallery.alt }}{% else %}Gallery image{% endif %}" style="max-width: 100%; height: auto; width: 400px;" />
+      </a>
+      
+      {% if gallery.title %}
+      <figcaption class="gallery-caption">
+        {{ gallery.title }}
+      </figcaption>
+      {% endif %}
+    </figure>
+  {% endfor %}
+</div>

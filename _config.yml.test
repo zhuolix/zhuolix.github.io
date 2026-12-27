@@ -1,0 +1,7 @@
+# Test: Add a gallery item to see if it renders
+---
+- title: "Test Image Gallery"
+  collection: gallery
+  image: "/images/gallery/test-image.jpg"
+  caption: "This is a test gallery image showing the gallery functionality works"
+  alt: "Test gallery image placeholder"

@@ -1,0 +1,19 @@
+---
+layout: none
+---
+# Gallery Images
+# Each item should have an image_path (relative to _gallery/ folder) and optional title and alt text
+- image_path: image1.jpg
+  title: Test Image 1
+
+- image_path: image2.jpg
+  title: Test Image 2
+
+- image_path: image3.jpg
+  title: Test Image 3
+
+- image_path: image4.jpg
+  title: Test Image 4
+
+- image_path: image5.jpg
+  title: Test Image 5

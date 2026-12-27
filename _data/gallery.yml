@@ -1,0 +1,15 @@
+---
+layout: none
+gallery_items:
+  - image_path: images/beijing-great-wall.JPG
+    title: Test Image 1
+  - image_path: images/screenshots/Screenshot 2026-12-26 at 21.02.02.png
+    title: Screenshot
+  - image_path: images/screenshots/Screenshot 2026-12-26 at 21.30.05.png
+    title: Latest Screenshot
+  - image_path: images/screenshots/Screenshot 2026-12-26 at 21.40.49.png
+    title: Another Screenshot
+  - image_path: images/screenshots/Screenshot 2026-12-26 at 22.06.25.png
+    title: Latest Screenshot
+
+---
